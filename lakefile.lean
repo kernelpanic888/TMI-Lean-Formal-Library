@@ -33,6 +33,7 @@ lean_lib TMI where
     `TMI.InterfaceFoundationsAlpha,
     `TMI.InterfaceFoundationsV051Alpha,
     `TMI.InterfaceFoundationsV052Alpha,
+    `TMI.InterfaceFoundations.PlanckTouchLimit,
     `TMI.SpinorOntology,
     `TMI.ActivationRelicTwoAxisTime,
     `TMI.ActivationRelicTwoAxisTimeAudit,
